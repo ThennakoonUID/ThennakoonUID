@@ -71,7 +71,7 @@ I am an **Electronic & Telecommunication / Biomedical Engineering** undergraduat
 
 <div align="center">
 
-[![LinkedIn](https://shields.io)](https://linkedin.com)
-[![Email](https://shields.io)](mailto:your.email@example.com)
+[![LinkedIn](https://shields.io)]([https://linkedin.com](https://www.linkedin.com/in/induwara-thennakoon-416678342?utm_source=share&utm_campaign=share_via&utm_content=profile&utm_medium=android_app))
+[![Email](https://shields.io)](mailto:induwara17765@gmail.com)
 
 </div>
